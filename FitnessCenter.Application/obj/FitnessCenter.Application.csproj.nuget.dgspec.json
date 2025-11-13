@@ -1,0 +1,247 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Application/FitnessCenter.Application.csproj": {}
+  },
+  "projects": {
+    "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Application/FitnessCenter.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Application/FitnessCenter.Application.csproj",
+        "projectName": "FitnessCenter.Application",
+        "projectPath": "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Application/FitnessCenter.Application.csproj",
+        "packagesPath": "/home/ziara/.nuget/packages/",
+        "outputPath": "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/ziara/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/lib/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Core/FitnessCenter.Core.csproj": {
+                "projectPath": "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Core/FitnessCenter.Core.csproj"
+              },
+              "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Infrastructure/FitnessCenter.Infrastructure.csproj": {
+                "projectPath": "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Infrastructure/FitnessCenter.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.6.0, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[7.7.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/9.0.111/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Core/FitnessCenter.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Core/FitnessCenter.Core.csproj",
+        "projectName": "FitnessCenter.Core",
+        "projectPath": "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Core/FitnessCenter.Core.csproj",
+        "packagesPath": "/home/ziara/.nuget/packages/",
+        "outputPath": "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/ziara/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/lib/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/9.0.111/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Infrastructure/FitnessCenter.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Infrastructure/FitnessCenter.Infrastructure.csproj",
+        "projectName": "FitnessCenter.Infrastructure",
+        "projectPath": "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Infrastructure/FitnessCenter.Infrastructure.csproj",
+        "packagesPath": "/home/ziara/.nuget/packages/",
+        "outputPath": "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/ziara/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/lib/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Core/FitnessCenter.Core.csproj": {
+                "projectPath": "/home/ziara/Documents/Project/Fitness Center Management System/FitnessCenter.Core/FitnessCenter.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.0.123, )"
+            },
+            "Hangfire": {
+              "target": "Package",
+              "version": "[1.8.22, )"
+            },
+            "Hangfire.SqlServer": {
+              "target": "Package",
+              "version": "[1.8.22, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[6.1.0, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/9.0.111/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

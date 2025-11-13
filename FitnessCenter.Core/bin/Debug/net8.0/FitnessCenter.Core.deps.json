@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "FitnessCenter.Core/1.0.0": {
+        "runtime": {
+          "FitnessCenter.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FitnessCenter.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
